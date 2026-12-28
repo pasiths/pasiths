@@ -1,94 +1,63 @@
-<div align="center">
+<!-- Pasith Senevirathna · 2027 · pasiths/pasiths -->
+<p align="center">
+  <img width="100%" src="./assets/colombo.svg" alt="Pasith Senevirathna · Full Stack and Backend Engineer · Colombo, Sri Lanka">
+</p>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=185&section=header&text=Pasith%20Senevirathna&fontSize=42&fontColor=58A6FF&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%7C%20Backend%20Engineer%20%E2%80%A2%20Colombo%2C%20SL&descAlignY=58&descSize=16" width="100%" alt="Pasith Senevirathna header banner" />
+<p align="center">
+  <img width="550" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=2700&amp;pause=1200&amp;color=818CF8&amp;center=true&amp;vCenter=true&amp;width=550&amp;height=48&amp;lines=Node.js+%C2%B7+TypeScript+%C2%B7+PostgreSQL;Java+%C2%B7+Spring+%C2%B7+Docker;PHP+%C2%B7+Laravel+%C2%B7+React" alt="Node.js, TypeScript, PostgreSQL, Java, Spring, Docker, PHP, Laravel and React">
+</p>
 
-  <br />
+<p align="center">
+  <a href="https://www.linkedin.com/in/pasiths/"><img width="38" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="https://github.com/pasiths"><img width="38" src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub"></a>&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@pasiths_dev"><img width="38" height="38" src="https://cdn.simpleicons.org/youtube/FF445E" alt="YouTube" title="YouTube"></a>&nbsp;&nbsp;
+  <a href="mailto:pasith.info@gmail.com"><img width="38" src="https://skillicons.dev/icons?i=gmail" alt="Email Pasith" title="pasith.info@gmail.com"></a>
+</p>
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=720&lines=Full+Stack+Software+Engineer;Backend+%26+API+Architect;Node.js+%E2%80%A2+Java+%E2%80%A2+Laravel+%E2%80%A2+React;Docker+%E2%80%A2+PostgreSQL+%E2%80%A2+Colombo%2C+SL" alt="Typing animation" />
-  </a>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+    <img width="100%" src="./assets/stack.svg" alt="TypeScript, Node.js, Express, PostgreSQL, Docker, React, Next.js, JavaScript, Java, Spring, PHP, Laravel, C#, Python, Dart, Flutter, C, Vite, MySQL, MongoDB, Git, GitHub, Linux and VS Code">
+  </picture>
+</p>
 
-  <br /><br />
+<p align="center">
+  <a href="https://github.com/pasiths?tab=repositories"><img width="434" src="https://github-stats-extended.vercel.app/api?username=pasiths&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;bg_color=30,091329,22204A,462C58&amp;text_color=E3ECFF&amp;icon_color=7DCFFF&amp;ring_color=FF9D93&amp;border_radius=16&amp;rank_icon=github" alt="Stars, commits, pull requests, issues and repositories contributed to"></a>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs/?username=pasiths&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=5&amp;card_width=340&amp;border_radius=16"><img width="316" src="https://github-stats-extended.vercel.app/api/top-langs/?username=pasiths&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=5&amp;card_width=340&amp;border_radius=16" alt="Top five languages by percentage of code in Pasith’s public repositories"></a>
+</p>
 
-  <a href="https://www.linkedin.com/in/pasiths/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/pasiths"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.youtube.com/@pasiths_dev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="mailto:pasith.info@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<p align="center">
+  <img width="495" src="https://streak-stats.demolab.com/?user=pasiths&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=16&amp;background=30,091329,22204A,462C58&amp;ring=7DCFFF&amp;fire=FF9E94&amp;currStreakLabel=7DCFFF&amp;sideLabels=E3ECFF&amp;sideNums=E3ECFF&amp;dates=B6C8EF" alt="Total contributions, current streak and longest streak">
+</p>
 
-  <br /><br />
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pasiths&amp;days=31&amp;bg_color=101730&amp;color=b9caf4&amp;line=7dcfff&amp;point=ff9e94&amp;area=true&amp;area_color=ab86fc&amp;hide_border=true&amp;hide_title=true&amp;grid=false&amp;radius=16&amp;height=260" alt="Daily GitHub contributions over the last 31 days" title="Last 31 days">
+</p>
 
-  <img src="https://komarev.com/ghpvc/?username=pasiths&label=Views&color=58A6FF&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Base-Colombo%2C%20Sri%20Lanka-161B22?style=for-the-badge&logo=leaflet&logoColor=58A6FF" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-APIs%20%7C%20Microservices%20%7C%20Cloud-0D1117?style=for-the-badge&logo=docker&logoColor=58A6FF" alt="Focus" />
+<p align="center">
+  <img width="100%" src="https://gitshine.com/card/pasiths?layout=snake&amp;theme=tokyonight" alt="Animated snake tracing the past year of GitHub contributions">
+</p>
 
-</div>
+<p align="center">
+  <img width="100%" src="https://gitshine.com/card/pasiths?layout=city&amp;theme=tokyonight" alt="3D contribution city with one building per day, with height showing the number of contributions over the past year">
+</p>
 
-<br />
+<details>
+<summary>💼 Experience &amp; credentials</summary>
 
-## ⚡ Stack
+| Period | Role | Organization |
+| --- | --- | --- |
+| 2022 – Present | Full-stack web developer | Independent |
+| Nov 2025 – May 2026 | Software engineering intern | Intro Soft Global Solutions |
+| Jan 2025 – Oct 2025 | Backend developer | Endless Raven |
+| Nov 2023 – Nov 2024 | Backend developer | Syncraft |
 
-<div align="center">
+| Provider | Program |
+| --- | --- |
+| NIBM | Higher National Diploma in Software Engineering |
+| Docker | Foundations |
+| GitHub | Career Essentials |
+| Ubuntu | Linux Pro |
+| University of Moratuwa | Python & Web |
 
-  <img src="https://skillicons.dev/icons?i=js,ts,java,cs,php,python,dart,c&perline=8" alt="Languages" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,spring,laravel,flutter,vite,docker&perline=8" alt="Frameworks and DevOps" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,linux,github,vscode&perline=7" alt="Databases and Tools" />
-
-</div>
-
-<br />
-
-## 📊 Metrics
-
-<div align="center">
-
-  <img height="175" src="https://github-readme-stats.shion.dev/api?username=pasiths&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=pasiths&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-  <br /><br />
-
-  <img src="https://streak-stats.demolab.com/?user=pasiths&theme=tokyonight&hide_border=true" alt="Streak Stats" />
-
-  <br /><br />
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pasiths&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-
-  <br /><br />
-
-  <img src="https://raw.githubusercontent.com/pasiths/pasiths/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
-
-</div>
-
-<br />
-
-## 🏢 Timeline
-
-<div align="center">
-
-  | Period | Role | Org |
-  | :--- | :--- | :--- |
-  | `Nov 2025 – May 2026` | SWE Intern | **Intro Soft Global Solutions** |
-  | `Jan 2025 – Oct 2025` | Backend Dev | **Endless Raven** |
-  | `Nov 2023 – Nov 2024` | Backend Dev | **Syncraft** |
-  | `2022 – Present` | Full-Stack / Web | **Independent** |
-
-</div>
-
-<br />
-
-## 🏅 Credentials
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/NIBM-HND%20SWE-0D1117?style=for-the-badge&logo=academia&logoColor=58A6FF" alt="NIBM HND" />
-  <img src="https://img.shields.io/badge/Docker-Foundations-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Cert" />
-  <img src="https://img.shields.io/badge/GitHub-Career%20Essentials-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Cert" />
-  <img src="https://img.shields.io/badge/Ubuntu-Linux%20Pro-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Cert" />
-  <img src="https://img.shields.io/badge/UOM-Python%20%26%20Web-0A66C2?style=for-the-badge&logo=python&logoColor=white" alt="UOM Certs" />
-
-</div>
-
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=115&section=footer" width="100%" alt="Footer banner" />
+</details>
